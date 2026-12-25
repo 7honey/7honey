@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="318" viewBox="0 0 1120 318" role="img" aria-labelledby="title desc">
+<title id="title">Multimodal Sentiment</title>
+<desc id="desc">The speech channel is masked between the second and third words, leaving the text and vision cues aligned.</desc>
+<rect width="1120" height="318" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="560" y="49" text-anchor="middle" fill="#e5edf6" font-size="41" font-weight="700" font-family="'Times New Roman',Times,serif">Multimodal Sentiment</text>
+<text x="272" y="98" text-anchor="middle" fill="#e5edf6" font-size="23" font-weight="500">I</text>
+<text x="406" y="98" text-anchor="middle" fill="#e5edf6" font-size="23" font-weight="500">really</text>
+<text x="540" y="98" text-anchor="middle" fill="#e5edf6" font-size="23" font-weight="500">like</text>
+<text x="674" y="98" text-anchor="middle" fill="#e5edf6" font-size="23" font-weight="500">this</text>
+<text x="181" y="144" text-anchor="end" fill="#e5edf6" font-size="22" font-weight="400">Text</text>
+<rect x="205" y="113" width="131" height="46" fill="#202b38" stroke="none" stroke-width="1.4"/>
+<text x="272" y="144" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0.00</text>
+<rect x="339" y="113" width="131" height="46" fill="#294964" stroke="none" stroke-width="1.4"/>
+<text x="406" y="144" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0.20</text>
+<rect x="473" y="113" width="131" height="46" fill="#85c0f6" stroke="none" stroke-width="1.4"/>
+<text x="540" y="144" text-anchor="middle" fill="#101823" font-size="21" font-weight="400">0.90</text>
+<rect x="607" y="113" width="131" height="46" fill="#202b38" stroke="none" stroke-width="1.4"/>
+<text x="674" y="144" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0.00</text>
+<text x="181" y="193" text-anchor="end" fill="#e5edf6" font-size="22" font-weight="400">Speech</text>
+<rect x="205" y="162" width="131" height="46" fill="#213950" stroke="none" stroke-width="1.4"/>
+<text x="272" y="193" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0.10</text>
+<rect x="339" y="162" width="131" height="46" fill="#85c0f6" stroke="none" stroke-width="1.4"/>
+<text x="406" y="193" text-anchor="middle" fill="#101823" font-size="21" font-weight="400">0.85</text>
+<rect x="473" y="162" width="131" height="46" fill="#75442c" stroke="none" stroke-width="1.4"/>
+<text x="540" y="193" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">−0.35</text>
+<rect x="607" y="162" width="131" height="46" fill="#213950" stroke="none" stroke-width="1.4"/>
+<text x="674" y="193" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0.10</text>
+<text x="181" y="242" text-anchor="end" fill="#e5edf6" font-size="22" font-weight="400">Vision</text>
+<rect x="205" y="211" width="131" height="46" fill="#171f29" stroke="none" stroke-width="1.4"/>
+<text x="272" y="242" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">–</text>
+<rect x="339" y="211" width="131" height="46" fill="#365979" stroke="none" stroke-width="1.4"/>
+<text x="406" y="242" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0.35</text>
+<rect x="473" y="211" width="131" height="46" fill="#294964" stroke="none" stroke-width="1.4"/>
+<text x="540" y="242" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0.30</text>
+<rect x="607" y="211" width="131" height="46" fill="#213950" stroke="none" stroke-width="1.4"/>
+<text x="674" y="242" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0.15</text>
+<rect x="336" y="158" width="271" height="54" fill="none" stroke="#e5edf6" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M470,213L470,276" stroke="#e5edf6" stroke-width="1.4" fill="none"/>
+<path d="M470,276L549,276" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="560" y="283" text-anchor="start" fill="#e5edf6" font-size="20" font-weight="400">Speech gap</text>
+<path d="M774,184L865.3,184" stroke="#e5edf6" stroke-width="1.8" fill="none"/>
+<path d="M873,184L862,188.84L862,179.16Z" stroke="#e5edf6" stroke-width="0.3" fill="#e5edf6"/>
+<text x="907" y="123" text-anchor="start" fill="#adbed0" font-size="21" font-weight="400">Word score</text>
+<text x="969" y="174" text-anchor="middle" fill="#e5edf6" font-size="28" font-weight="400" font-family="'Times New Roman',Times,serif" font-style="italic">tanh(mean)</text>
+<path d="M884,194L1050,194" stroke="#4b6075" stroke-width="1" fill="none"/>
+<text x="900" y="232" text-anchor="start" fill="#e5edf6" font-size="20" font-weight="400">Average over</text>
+<text x="900" y="259" text-anchor="start" fill="#e5edf6" font-size="20" font-weight="400">four words</text>
+</g>
+</svg>

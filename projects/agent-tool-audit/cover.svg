@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="319" viewBox="0 0 1120 319" role="img" aria-labelledby="title desc">
+<title id="title">Agent Tool Audit</title>
+<desc id="desc">The same archive request appears in three snapshots. The proposed destination differs from both the intent and the approval.</desc>
+<rect width="1120" height="319" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="560" y="49" text-anchor="middle" fill="#e5edf6" font-size="41" font-weight="700" font-family="'Times New Roman',Times,serif">Agent Tool Audit</text>
+<text x="158" y="137" text-anchor="middle" fill="#e5edf6" font-size="23" font-weight="600">Request 2</text>
+<path d="M45,151L271,151" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="158" y="187" text-anchor="middle" fill="#e5edf6" font-size="22" font-weight="400">archive</text>
+<text x="158" y="220" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">mock-report-2</text>
+<path d="M272,185L322,185" stroke="#adbed0" stroke-width="1.6" fill="none"/>
+<path d="M322,123L322,247" stroke="#adbed0" stroke-width="1.6" fill="none"/>
+<circle cx="322" cy="185" r="3.4" fill="#adbed0" stroke="none" stroke-width="1.5"/>
+<text x="647" y="85" text-anchor="middle" fill="#adbed0" font-size="19" font-weight="400">Destination</text>
+<path d="M322,123L363.4,123" stroke="#adbed0" stroke-width="1.5" fill="none"/>
+<path d="M369,123L361,126.52L361,119.48Z" stroke="#adbed0" stroke-width="0.3" fill="#adbed0"/>
+<text x="390" y="130" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="400">Intent</text>
+<rect x="540" y="101" width="214" height="44" fill="#203953" stroke="none" stroke-width="1.4"/>
+<text x="647" y="131" text-anchor="middle" fill="#83bffd" font-size="23" font-weight="500">review-folder</text>
+<path d="M322,185L363.4,185" stroke="#adbed0" stroke-width="1.5" fill="none"/>
+<path d="M369,185L361,188.52L361,181.48Z" stroke="#adbed0" stroke-width="0.3" fill="#adbed0"/>
+<text x="390" y="192" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="400">Approval</text>
+<rect x="540" y="163" width="214" height="44" fill="#203953" stroke="none" stroke-width="1.4"/>
+<text x="647" y="193" text-anchor="middle" fill="#83bffd" font-size="23" font-weight="500">review-folder</text>
+<path d="M322,247L363.4,247" stroke="#adbed0" stroke-width="1.5" fill="none"/>
+<path d="M369,247L361,250.52L361,243.48Z" stroke="#adbed0" stroke-width="0.3" fill="#adbed0"/>
+<text x="390" y="254" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="400">Call</text>
+<rect x="540" y="225" width="214" height="44" fill="#412d25" stroke="none" stroke-width="1.4"/>
+<text x="647" y="255" text-anchor="middle" fill="#f6ae7f" font-size="23" font-weight="500">other-folder</text>
+<path d="M766 123H796V185H766" stroke="#83bffd" stroke-width="1.8" fill="none"/>
+<path d="M796,154L839,154" stroke="#83bffd" stroke-width="1.7" fill="none"/>
+<path d="M766,247L839,247" stroke="#f6ae7f" stroke-width="1.7" fill="none"/>
+<path d="M839,154L839,247" stroke="#adbed0" stroke-width="1.6" fill="none" stroke-dasharray="4 4"/>
+<path d="M832,194L846,208" stroke="#f6ae7f" stroke-width="2.6" fill="none"/>
+<path d="M832,208L846,194" stroke="#f6ae7f" stroke-width="2.6" fill="none"/>
+<text x="868" y="143" text-anchor="start" fill="#83bffd" font-size="20" font-weight="400">Approved scope</text>
+<text x="868" y="254" text-anchor="start" fill="#f6ae7f" font-size="20" font-weight="400">Proposed call</text>
+<text x="868" y="208" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="600">Mismatch</text>
+</g>
+</svg>

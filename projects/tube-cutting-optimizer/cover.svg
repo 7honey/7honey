@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="323" viewBox="0 0 1120 323" role="img" aria-labelledby="title desc">
+<title id="title">Tube Cutting Optimizer</title>
+<desc id="desc">Three 100-unit bars. Hatched sections are shared cuts. The middle bar carries a 40-unit tail across two batches.</desc>
+<rect width="1120" height="323" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="560" y="49" text-anchor="middle" fill="#e5edf6" font-size="41" font-weight="700" font-family="'Times New Roman',Times,serif">Tube Cutting Optimizer</text>
+<path d="M141,80L141,94" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M971,80L971,94" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M166,86L964.7,86" stroke="#e5edf6" stroke-width="1.2" fill="none"/>
+<path d="M971,86L962,89.96L962,82.04Z" stroke="#e5edf6" stroke-width="0.3" fill="#e5edf6"/>
+<path d="M946,86L147.3,86" stroke="#e5edf6" stroke-width="1.2" fill="none"/>
+<path d="M141,86L150,82.04L150,89.96Z" stroke="#e5edf6" stroke-width="0.3" fill="#e5edf6"/>
+<rect x="518" y="72" width="76" height="27" fill="#0f1620" stroke="none" stroke-width="1.4"/>
+<text x="556" y="93" text-anchor="middle" fill="#e5edf6" font-size="19" font-weight="400">100</text>
+<text x="120" y="134" text-anchor="end" fill="#e5edf6" font-size="21" font-weight="400">Bar 1</text>
+<rect x="141" y="109" width="830" height="37" fill="#2a3642" stroke="#e5edf6" stroke-width="1.4"/>
+<rect x="141" y="109" width="448.2" height="37" fill="#203953" stroke="#83bffd" stroke-width="1.4"/>
+<rect x="556" y="109" width="415" height="37" fill="#183b3c" stroke="#6dcab8" stroke-width="1.4"/>
+<rect x="556" y="109" width="33.2" height="37" fill="#412d25" stroke="#f6ae7f" stroke-width="1.1"/>
+<path d="M556,121.33L560,109" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M556,139.83L566,109" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M560,146L572,109" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M566,146L578,109" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M572,146L584,109" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M578,146L589.2,111.47" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M584,146L589.2,129.97" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<text x="348.5" y="135" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">A  54</text>
+<text x="780.1" y="135" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">A  50</text>
+<text x="120" y="190" text-anchor="end" fill="#e5edf6" font-size="21" font-weight="400">Bar 2</text>
+<rect x="141" y="165" width="830" height="37" fill="#2a3642" stroke="#e5edf6" stroke-width="1.4"/>
+<rect x="141" y="165" width="498" height="37" fill="#203953" stroke="#83bffd" stroke-width="1.4"/>
+<rect x="639" y="165" width="290.5" height="37" fill="#183b3c" stroke="#6dcab8" stroke-width="1.4"/>
+<text x="390" y="191" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">B  60</text>
+<text x="784.25" y="191" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">B  35</text>
+<path d="M938.5,183L989,183" stroke="#adbed0" stroke-width="1.3" fill="none"/>
+<text x="1000" y="190" text-anchor="start" fill="#adbed0" font-size="18" font-weight="400">Tail 5</text>
+<text x="120" y="246" text-anchor="end" fill="#e5edf6" font-size="21" font-weight="400">Bar 3</text>
+<rect x="141" y="221" width="830" height="37" fill="#2a3642" stroke="#e5edf6" stroke-width="1.4"/>
+<rect x="141" y="221" width="415" height="37" fill="#203953" stroke="#83bffd" stroke-width="1.4"/>
+<rect x="522.8" y="221" width="415" height="37" fill="#183b3c" stroke="#6dcab8" stroke-width="1.4"/>
+<rect x="522.8" y="221" width="33.2" height="37" fill="#412d25" stroke="#f6ae7f" stroke-width="1.1"/>
+<path d="M522.8,233.33L526.8,221" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M522.8,251.83L532.8,221" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M526.8,258L538.8,221" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M532.8,258L544.8,221" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M538.8,258L550.8,221" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M544.8,258L556,223.47" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<path d="M550.8,258L556,241.97" stroke="#f6ae7f" stroke-width="1.5" fill="none"/>
+<text x="331.9" y="247" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">C  50</text>
+<text x="746.9" y="247" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">C  50</text>
+<path d="M946.8,239L989,239" stroke="#adbed0" stroke-width="1.3" fill="none"/>
+<text x="1000" y="246" text-anchor="start" fill="#adbed0" font-size="18" font-weight="400">Tail 4</text>
+<path d="M536.8,261L536.8,290" stroke="#f6ae7f" stroke-width="1.45" fill="none"/>
+<path d="M536.8,290L455,290" stroke="#f6ae7f" stroke-width="1.45" fill="none"/>
+<text x="440" y="297" text-anchor="end" fill="#f6ae7f" font-size="20" font-weight="400">Shared cut (4)</text>
+<path d="M639,161L639,207" stroke="#e5edf6" stroke-width="1.7" fill="none" stroke-dasharray="5 5"/>
+<path d="M639 205V211H1004" stroke="#e5edf6" stroke-width="1.12" fill="none"/>
+<text x="1012" y="217" text-anchor="start" fill="#e5edf6" font-size="17" font-weight="400">Batch 2</text>
+</g>
+</svg>

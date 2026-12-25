@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
+<title id="title">Audio Inference Checks</title>
+<desc id="desc">A three-tap convolution reads the first three normalized samples. Adjacent windows shift by one sample and produce six outputs.</desc>
+<rect width="1120" height="320" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="560" y="49" text-anchor="middle" fill="#e5edf6" font-size="41" font-weight="700" font-family="'Times New Roman',Times,serif">Audio Inference Checks</text>
+<text x="152" y="115" text-anchor="end" fill="#e5edf6" font-size="22" font-weight="400">Input</text>
+<text x="152" y="191" text-anchor="end" fill="#e5edf6" font-size="22" font-weight="400">Weights</text>
+<text x="152" y="282" text-anchor="end" fill="#e5edf6" font-size="22" font-weight="400">Output</text>
+<rect x="191" y="83" width="108" height="47" fill="#203953" stroke="none" stroke-width="1.4"/>
+<text x="245" y="114" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0</text>
+<path d="M245,132L245,156" stroke="#adbed0" stroke-width="1.45" fill="none"/>
+<text x="245" y="191" text-anchor="middle" fill="#e5edf6" font-size="26" font-weight="400">¼</text>
+<path d="M245,205L303.85,246.38" stroke="#83bffd" stroke-width="1.6" fill="none"/>
+<path d="M309,250L299.36,248.06L303.92,241.58Z" stroke="#83bffd" stroke-width="0.3" fill="#83bffd"/>
+<rect x="301" y="254" width="108" height="42" fill="#203953" stroke="none" stroke-width="1.4"/>
+<text x="355" y="282" text-anchor="middle" fill="#83bffd" font-size="21" font-weight="700">0.125</text>
+<rect x="301" y="83" width="108" height="47" fill="#203953" stroke="none" stroke-width="1.4"/>
+<text x="355" y="114" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0</text>
+<path d="M355,132L355,156" stroke="#adbed0" stroke-width="1.45" fill="none"/>
+<text x="355" y="191" text-anchor="middle" fill="#e5edf6" font-size="26" font-weight="400">½</text>
+<path d="M355,205L355,243.7" stroke="#83bffd" stroke-width="1.6" fill="none"/>
+<path d="M355,250L351.04,241L358.96,241Z" stroke="#83bffd" stroke-width="0.3" fill="#83bffd"/>
+<rect x="411" y="254" width="108" height="42" fill="#1b2e43" stroke="none" stroke-width="1.4"/>
+<text x="465" y="282" text-anchor="middle" fill="#83bffd" font-size="21" font-weight="400">0.25</text>
+<rect x="411" y="83" width="108" height="47" fill="#203953" stroke="none" stroke-width="1.4"/>
+<text x="465" y="114" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0.5</text>
+<path d="M465,132L465,156" stroke="#adbed0" stroke-width="1.45" fill="none"/>
+<text x="465" y="191" text-anchor="middle" fill="#e5edf6" font-size="26" font-weight="400">¼</text>
+<path d="M465,205L406.15,246.38" stroke="#83bffd" stroke-width="1.6" fill="none"/>
+<path d="M401,250L406.08,241.58L410.64,248.06Z" stroke="#83bffd" stroke-width="0.3" fill="#83bffd"/>
+<rect x="521" y="254" width="108" height="42" fill="#1b2e43" stroke="none" stroke-width="1.4"/>
+<text x="575" y="282" text-anchor="middle" fill="#83bffd" font-size="21" font-weight="400">0.125</text>
+<rect x="521" y="83" width="108" height="47" fill="#222d3a" stroke="none" stroke-width="1.4"/>
+<text x="575" y="114" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0</text>
+<rect x="631" y="254" width="108" height="42" fill="#342820" stroke="none" stroke-width="1.4"/>
+<text x="685" y="282" text-anchor="middle" fill="#f6ae7f" font-size="21" font-weight="400">−0.0625</text>
+<rect x="631" y="83" width="108" height="47" fill="#222d3a" stroke="none" stroke-width="1.4"/>
+<text x="685" y="114" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0</text>
+<rect x="741" y="254" width="108" height="42" fill="#342820" stroke="none" stroke-width="1.4"/>
+<text x="795" y="282" text-anchor="middle" fill="#f6ae7f" font-size="21" font-weight="400">−0.125</text>
+<rect x="741" y="83" width="108" height="47" fill="#222d3a" stroke="none" stroke-width="1.4"/>
+<text x="795" y="114" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">−0.25</text>
+<rect x="851" y="254" width="108" height="42" fill="#342820" stroke="none" stroke-width="1.4"/>
+<text x="905" y="282" text-anchor="middle" fill="#f6ae7f" font-size="21" font-weight="400">−0.0625</text>
+<rect x="851" y="83" width="108" height="47" fill="#222d3a" stroke="none" stroke-width="1.4"/>
+<text x="905" y="114" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0</text>
+<rect x="961" y="83" width="108" height="47" fill="#222d3a" stroke="none" stroke-width="1.4"/>
+<text x="1015" y="114" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="400">0</text>
+<rect x="190" y="82" width="330" height="49" fill="none" stroke="#83bffd" stroke-width="1.8"/>
+<path d="M550,156L648.4,156" stroke="#adbed0" stroke-width="1.4" fill="none"/>
+<path d="M654,156L646,159.52L646,152.48Z" stroke="#adbed0" stroke-width="0.3" fill="#adbed0"/>
+<text x="670" y="162" text-anchor="start" fill="#adbed0" font-size="19" font-weight="400">Stride 1</text>
+<text x="803" y="219" text-anchor="middle" fill="#e5edf6" font-size="24" font-weight="400" font-family="'Times New Roman',Times,serif" font-style="italic">0 × ¼  +  0 × ½  +  0.5 × ¼  =  0.125</text>
+</g>
+</svg>

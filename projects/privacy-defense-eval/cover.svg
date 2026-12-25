@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="335" viewBox="0 0 1120 335" role="img" aria-labelledby="title desc">
+<title id="title">Privacy Defense Evaluation</title>
+<desc id="desc">Of four cases, A loses two matches. B loses one and gains one. Each band is one case.</desc>
+<rect width="1120" height="335" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="560" y="49" text-anchor="middle" fill="#e5edf6" font-size="41" font-weight="700" font-family="'Times New Roman',Times,serif">Privacy Defense Evaluation</text>
+<text x="283" y="91" text-anchor="middle" fill="#e5edf6" font-size="22" font-weight="600">Method A</text>
+<text x="111" y="91" text-anchor="middle" fill="#adbed0" font-size="19" font-weight="400">Before</text>
+<text x="455" y="91" text-anchor="middle" fill="#adbed0" font-size="19" font-weight="400">After</text>
+<path d="M116 141C272 141 294 155 450 155v29C294 184 272 170 116 170Z" stroke="none" stroke-width="0" fill="#f6ae7f" opacity="0.78"/>
+<rect x="109" y="141" width="7" height="29" fill="#e5edf6" stroke="none" stroke-width="1.4"/>
+<rect x="450" y="155" width="7" height="29" fill="#8495a6" stroke="none" stroke-width="1.4"/>
+<text x="98" y="162" text-anchor="end" fill="#e5edf6" font-size="19" font-weight="400">c1</text>
+<text x="468" y="176" text-anchor="start" fill="#e5edf6" font-size="19" font-weight="400">c1</text>
+<path d="M116 174C272 174 294 188 450 188v29C294 217 272 203 116 203Z" stroke="none" stroke-width="0" fill="#f6ae7f" opacity="0.78"/>
+<rect x="109" y="174" width="7" height="29" fill="#e5edf6" stroke="none" stroke-width="1.4"/>
+<rect x="450" y="188" width="7" height="29" fill="#8495a6" stroke="none" stroke-width="1.4"/>
+<text x="98" y="195" text-anchor="end" fill="#e5edf6" font-size="19" font-weight="400">c2</text>
+<text x="468" y="209" text-anchor="start" fill="#e5edf6" font-size="19" font-weight="400">c2</text>
+<path d="M116 108C272 108 294 108 450 108v29C294 137 272 137 116 137Z" stroke="none" stroke-width="0" fill="#83bffd" opacity="0.78"/>
+<rect x="109" y="108" width="7" height="29" fill="#e5edf6" stroke="none" stroke-width="1.4"/>
+<rect x="450" y="108" width="7" height="29" fill="#e5edf6" stroke="none" stroke-width="1.4"/>
+<text x="98" y="129" text-anchor="end" fill="#e5edf6" font-size="19" font-weight="400">c3</text>
+<text x="468" y="129" text-anchor="start" fill="#e5edf6" font-size="19" font-weight="400">c3</text>
+<path d="M116 221C272 221 294 221 450 221v29C294 250 272 250 116 250Z" stroke="none" stroke-width="0" fill="#607187" opacity="0.78"/>
+<rect x="109" y="221" width="7" height="29" fill="#8495a6" stroke="none" stroke-width="1.4"/>
+<rect x="450" y="221" width="7" height="29" fill="#8495a6" stroke="none" stroke-width="1.4"/>
+<text x="98" y="242" text-anchor="end" fill="#e5edf6" font-size="19" font-weight="400">c4</text>
+<text x="468" y="242" text-anchor="start" fill="#e5edf6" font-size="19" font-weight="400">c4</text>
+<text x="111" y="283" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">3/4</text>
+<text x="455" y="283" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">1/4</text>
+<text x="830" y="91" text-anchor="middle" fill="#e5edf6" font-size="22" font-weight="600">Method B</text>
+<text x="658" y="91" text-anchor="middle" fill="#adbed0" font-size="19" font-weight="400">Before</text>
+<text x="1002" y="91" text-anchor="middle" fill="#adbed0" font-size="19" font-weight="400">After</text>
+<path d="M663 108C819 108 841 108 997 108v29C841 137 819 137 663 137Z" stroke="none" stroke-width="0" fill="#83bffd" opacity="0.78"/>
+<rect x="656" y="108" width="7" height="29" fill="#e5edf6" stroke="none" stroke-width="1.4"/>
+<rect x="997" y="108" width="7" height="29" fill="#e5edf6" stroke="none" stroke-width="1.4"/>
+<text x="645" y="129" text-anchor="end" fill="#e5edf6" font-size="19" font-weight="400">c1</text>
+<text x="1015" y="129" text-anchor="start" fill="#e5edf6" font-size="19" font-weight="400">c1</text>
+<path d="M663 141C819 141 841 188 997 188v29C841 217 819 170 663 170Z" stroke="none" stroke-width="0" fill="#f6ae7f" opacity="0.78"/>
+<rect x="656" y="141" width="7" height="29" fill="#e5edf6" stroke="none" stroke-width="1.4"/>
+<rect x="997" y="188" width="7" height="29" fill="#8495a6" stroke="none" stroke-width="1.4"/>
+<text x="645" y="162" text-anchor="end" fill="#e5edf6" font-size="19" font-weight="400">c2</text>
+<text x="1015" y="209" text-anchor="start" fill="#e5edf6" font-size="19" font-weight="400">c2</text>
+<path d="M663 188C819 188 841 141 997 141v29C841 170 819 217 663 217Z" stroke="none" stroke-width="0" fill="#6dcab8" opacity="0.78"/>
+<rect x="656" y="188" width="7" height="29" fill="#8495a6" stroke="none" stroke-width="1.4"/>
+<rect x="997" y="141" width="7" height="29" fill="#e5edf6" stroke="none" stroke-width="1.4"/>
+<text x="645" y="209" text-anchor="end" fill="#e5edf6" font-size="19" font-weight="400">c3</text>
+<text x="1015" y="162" text-anchor="start" fill="#e5edf6" font-size="19" font-weight="400">c3</text>
+<path d="M663 221C819 221 841 221 997 221v29C841 250 819 250 663 250Z" stroke="none" stroke-width="0" fill="#607187" opacity="0.78"/>
+<rect x="656" y="221" width="7" height="29" fill="#8495a6" stroke="none" stroke-width="1.4"/>
+<rect x="997" y="221" width="7" height="29" fill="#8495a6" stroke="none" stroke-width="1.4"/>
+<text x="645" y="242" text-anchor="end" fill="#e5edf6" font-size="19" font-weight="400">c4</text>
+<text x="1015" y="242" text-anchor="start" fill="#e5edf6" font-size="19" font-weight="400">c4</text>
+<text x="658" y="283" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">2/4</text>
+<text x="1002" y="283" text-anchor="middle" fill="#e5edf6" font-size="20" font-weight="400">2/4</text>
+<rect x="176" y="305" width="29" height="14" fill="#83bffd" stroke="none" stroke-width="1.4"/>
+<text x="216" y="319" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">Retained hit</text>
+<rect x="387" y="305" width="29" height="14" fill="#f6ae7f" stroke="none" stroke-width="1.4"/>
+<text x="427" y="319" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">Lost hit</text>
+<rect x="598" y="305" width="29" height="14" fill="#6dcab8" stroke="none" stroke-width="1.4"/>
+<text x="638" y="319" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">New hit</text>
+<rect x="809" y="305" width="29" height="14" fill="#607187" stroke="none" stroke-width="1.4"/>
+<text x="849" y="319" text-anchor="start" fill="#e5edf6" font-size="18" font-weight="400">Unmatched</text>
+</g>
+</svg>

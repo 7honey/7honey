@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340" role="img" aria-labelledby="title desc">
+<title id="title">Model Inversion Evaluation</title>
+<desc id="desc">Rankings appear in a different order in the predictions file. Joining by sample ID gives target ranks one, one, two and three.</desc>
+<rect width="1120" height="340" fill="#0f1620"/>
+<g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" stroke-linejoin="round">
+<text x="560" y="49" text-anchor="middle" fill="#e5edf6" font-size="41" font-weight="700" font-family="'Times New Roman',Times,serif">Model Inversion Evaluation</text>
+<text x="61" y="103" text-anchor="start" fill="#adbed0" font-size="21" font-weight="400">Target</text>
+<text x="242" y="103" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">Sample ID</text>
+<text x="527" y="103" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">Saved ID</text>
+<text x="694" y="103" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">Rank 1</text>
+<text x="847" y="103" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">Rank 2</text>
+<text x="1000" y="103" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">Rank 3</text>
+<path d="M50,117L1070,117" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<path d="M50,317L1070,317" stroke="#e5edf6" stroke-width="1.5" fill="none"/>
+<text x="61" y="151" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="400">amber</text>
+<text x="242" y="151" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="600">s1</text>
+<text x="527" y="199" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="600">s1</text>
+<path d="M272 144C358 144 410 192 496 192" stroke="#0f1620" stroke-width="7" fill="none"/>
+<path d="M272 144C358 144 410 192 496 192" stroke="#83bffd" stroke-width="2.8" fill="none"/>
+<circle cx="272" cy="144" r="4.5" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<circle cx="496" cy="192" r="4.5" fill="#83bffd" stroke="none" stroke-width="1.5"/>
+<rect x="635" y="174" width="118" height="36" fill="#203953" stroke="none" stroke-width="1.4"/>
+<text x="694" y="199" text-anchor="middle" fill="#83bffd" font-size="21" font-weight="700">amber</text>
+<text x="847" y="199" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">coral</text>
+<text x="1000" y="199" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">blue</text>
+<text x="61" y="199" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="400">amber</text>
+<text x="242" y="199" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="600">s2</text>
+<text x="527" y="295" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="600">s2</text>
+<path d="M272 192C358 192 410 288 496 288" stroke="#0f1620" stroke-width="7" fill="none"/>
+<path d="M272 192C358 192 410 288 496 288" stroke="#6dcab8" stroke-width="2.8" fill="none"/>
+<circle cx="272" cy="192" r="4.5" fill="#6dcab8" stroke="none" stroke-width="1.5"/>
+<circle cx="496" cy="288" r="4.5" fill="#6dcab8" stroke="none" stroke-width="1.5"/>
+<rect x="635" y="270" width="118" height="36" fill="#203953" stroke="none" stroke-width="1.4"/>
+<text x="694" y="295" text-anchor="middle" fill="#83bffd" font-size="21" font-weight="700">amber</text>
+<text x="847" y="295" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">blue</text>
+<text x="1000" y="295" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">coral</text>
+<text x="61" y="247" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="400">blue</text>
+<text x="242" y="247" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="600">s3</text>
+<text x="527" y="151" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="600">s3</text>
+<path d="M272 240C358 240 410 144 496 144" stroke="#0f1620" stroke-width="7" fill="none"/>
+<path d="M272 240C358 240 410 144 496 144" stroke="#f6ae7f" stroke-width="2.8" fill="none"/>
+<circle cx="272" cy="240" r="4.5" fill="#f6ae7f" stroke="none" stroke-width="1.5"/>
+<circle cx="496" cy="144" r="4.5" fill="#f6ae7f" stroke="none" stroke-width="1.5"/>
+<text x="694" y="151" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">coral</text>
+<rect x="788" y="126" width="118" height="36" fill="#203953" stroke="none" stroke-width="1.4"/>
+<text x="847" y="151" text-anchor="middle" fill="#83bffd" font-size="21" font-weight="700">blue</text>
+<text x="1000" y="151" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">amber</text>
+<text x="61" y="295" text-anchor="start" fill="#e5edf6" font-size="22" font-weight="400">coral</text>
+<text x="242" y="295" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="600">s4</text>
+<text x="527" y="247" text-anchor="middle" fill="#e5edf6" font-size="21" font-weight="600">s4</text>
+<path d="M272 288C358 288 410 240 496 240" stroke="#0f1620" stroke-width="7" fill="none"/>
+<path d="M272 288C358 288 410 240 496 240" stroke="#c7adec" stroke-width="2.8" fill="none"/>
+<circle cx="272" cy="288" r="4.5" fill="#c7adec" stroke="none" stroke-width="1.5"/>
+<circle cx="496" cy="240" r="4.5" fill="#c7adec" stroke="none" stroke-width="1.5"/>
+<text x="694" y="247" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">amber</text>
+<text x="847" y="247" text-anchor="middle" fill="#adbed0" font-size="21" font-weight="400">blue</text>
+<rect x="941" y="222" width="118" height="36" fill="#203953" stroke="none" stroke-width="1.4"/>
+<text x="1000" y="247" text-anchor="middle" fill="#83bffd" font-size="21" font-weight="700">coral</text>
+</g>
+</svg>
