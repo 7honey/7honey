@@ -19,6 +19,12 @@ I’m **7honey** (脉枫). I study image generation and model privacy with PyTor
 
 ## Public work
 
+### [KazeTV 风影](https://github.com/7honey/KazeTV)
+
+I built KazeTV to keep TV series, anime and short dramas in one library. A single search [queries multiple sources in parallel](https://github.com/7honey/KazeTV/blob/v1.0.0/src/server/engines/aggregator.ts#L122-L146) and groups results by title. I can pause on my laptop, [sync my progress](https://github.com/7honey/KazeTV/blob/v1.0.0/src/shared/syncMerge.ts#L50-L66) and pick up on my phone, or save a few episodes to watch offline.
+
+**[Download installers](https://github.com/7honey/KazeTV/releases/latest)** · Windows / Android / iOS / Linux (sign the iOS app before installing)
+
 ### [Generating butterflies with DDPM](https://github.com/7honey/learning/blob/main/unit1/01_introduction_to_diffusers.ipynb)
 
 I trained two unconditional diffusion models on butterfly images while working through the [Hugging Face course](https://github.com/huggingface/diffusion-models-class/tree/main/unit1). A U-Net learns to predict the added noise. Sampling starts with noise and gradually reveals wing shapes and markings.

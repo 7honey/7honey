@@ -19,6 +19,12 @@
 
 ## 公开作品
 
+### [KazeTV 风影](https://github.com/7honey/KazeTV)
+
+我把电视剧、番剧和短剧放进同一个片库。搜一次片名，KazeTV 就会[并行查询多个片源](https://github.com/7honey/KazeTV/blob/v1.0.0/src/server/engines/aggregator.ts#L122-L146)，把同名结果合在一起。电脑上看到一半，手机[同步进度](https://github.com/7honey/KazeTV/blob/v1.0.0/src/shared/syncMerge.ts#L50-L66)后就能接着看。出门前还可以缓存几集，路上离线观看。
+
+**[下载安装包](https://github.com/7honey/KazeTV/releases/latest)** · Windows / Android / iOS / Linux（iOS 需自行签名）
+
 ### [从噪声到蝴蝶](https://github.com/7honey/learning/blob/main/unit1/01_introduction_to_diffusers.ipynb)
 
 跟着 [Hugging Face 扩散模型课程](https://github.com/huggingface/diffusion-models-class/tree/main/unit1)，我用蝴蝶照片训练了两个无条件扩散模型。训练时让 U-Net 预测加入照片的噪声，采样时从纯噪声出发，逐步生成翅膀的轮廓和纹理。
