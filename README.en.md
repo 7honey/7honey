@@ -19,11 +19,11 @@ I’m **7honey** (脉枫). I study image generation and model privacy with PyTor
 
 ## Public work
 
-### [KazeTV 风影](https://github.com/7honey/KazeTV)
+### [MintBox 薄荷剧场](https://github.com/7honey/MintBox)
 
-I built KazeTV to keep TV series, anime and short dramas in one library. A single search [queries multiple sources in parallel](https://github.com/7honey/KazeTV/blob/v1.0.0/src/server/engines/aggregator.ts#L122-L146) and groups results by title. I can pause on my laptop, [sync my progress](https://github.com/7honey/KazeTV/blob/v1.0.0/src/shared/syncMerge.ts#L50-L66) and pick up on my phone, or save a few episodes to watch offline.
+I built MintBox to keep TV series, anime and short dramas in one library. A single search [queries multiple sources in parallel](https://github.com/7honey/MintBox/blob/main/src/server/engines/aggregator.ts) and groups results by title. I can pause on my laptop, [sync my progress](https://github.com/7honey/MintBox/blob/main/src/shared/syncMerge.ts) and pick up on my phone, or save a few episodes to watch offline.
 
-**[Download installers](https://github.com/7honey/KazeTV/releases/latest)** · Windows / Android / iOS / Linux (sign the iOS app before installing)
+**[Download installers](https://github.com/7honey/MintBox/releases/latest)** · Windows / Android / iOS / Linux (sign the iOS app before installing)
 
 ### [Generating butterflies with DDPM](https://github.com/7honey/learning/blob/main/unit1/01_introduction_to_diffusers.ipynb)
 

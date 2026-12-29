@@ -19,11 +19,11 @@
 
 ## 公开作品
 
-### [KazeTV 风影](https://github.com/7honey/KazeTV)
+### [MintBox 薄荷剧场](https://github.com/7honey/MintBox)
 
-我把电视剧、番剧和短剧放进同一个片库。搜一次片名，KazeTV 就会[并行查询多个片源](https://github.com/7honey/KazeTV/blob/v1.0.0/src/server/engines/aggregator.ts#L122-L146)，把同名结果合在一起。电脑上看到一半，手机[同步进度](https://github.com/7honey/KazeTV/blob/v1.0.0/src/shared/syncMerge.ts#L50-L66)后就能接着看。出门前还可以缓存几集，路上离线观看。
+我把电视剧、番剧和短剧放进同一个片库。搜一次片名，MintBox 就会[并行查询多个片源](https://github.com/7honey/MintBox/blob/main/src/server/engines/aggregator.ts)，把同名结果合在一起。电脑上看到一半，手机[同步进度](https://github.com/7honey/MintBox/blob/main/src/shared/syncMerge.ts)后就能接着看。出门前还可以缓存几集，路上离线观看。
 
-**[下载安装包](https://github.com/7honey/KazeTV/releases/latest)** · Windows / Android / iOS / Linux（iOS 需自行签名）
+**[下载安装包](https://github.com/7honey/MintBox/releases/latest)** · Windows / Android / iOS / Linux（iOS 需自行签名）
 
 ### [从噪声到蝴蝶](https://github.com/7honey/learning/blob/main/unit1/01_introduction_to_diffusers.ipynb)
 
